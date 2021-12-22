@@ -50,5 +50,38 @@ In this project we made two different GUIs. A more simple GUI that is based only
 The command that initializes the GUI (according to assignment's orders) is `plot_graph()`. It first pops up a window to the user, asking if he wants to use the simple or advanced GUI. 
 
 ### Simple GUI: 
+This feature in our project uses strictly matplotlib. We simply draw a dot and an ID for each node in the dictionary of nodes in the graph. 
+Then, we go through each node and get the out edges of this particular node. 
+We use this data to find the source and destination nodes. We use their x, y values to draw an arrow pointing from the source to the destination. 
 
+For each edge drawn we add 1 to a counter and at the end of the function we compare e_size and ecounter. We use this for software safety.
+</br> 
+We used the following source:
+https://www.southampton.ac.uk/~feeg1001/notebooks/Matplotlib.html
 
+![simpleGUI](https://user-images.githubusercontent.com/90526270/147105352-b65b9d5f-f7c3-4ad0-bf76-2db009dc2e16.png)
+
+### Advanced GUI: - WIP
+This feature uses - in addition to matplotlib - pygame and easygui. 
+easygui is an open library for simple popups, it uses tkinter. 
+The reason we did not implement this feature ourselves, is because the GUI was not a crucial part of the assignment. 
+
+We used the following source for combining matplotlib and pygame: 
+http://www.pygame.org/wiki/MatplotlibPygame
+
+The pygame window will show the graph on the left side of the screen, and buttons on the right side. 
+We emphasize that this feature is WIP and **the design is just for debugging purposes**.
+##### Known bug - the program will crash when entering a null or wrong input. 
+![advancedGUI](https://user-images.githubusercontent.com/90526270/147106518-63b20927-517f-448f-88ca-c04323d53784.png)
+
+There are 11 buttons, the top half is for the different algorithms and the bottom half is for editing the graph. 
+
+##### Refreshing the graph -
+For refreshing the graph in pygame, for each button listener, if a refresh is needer we change the boolean `updated` from False to True. 
+At the end of the while loop (-pygame) we check if `updated` is True, if it is, we update the graph. Using the draw_graph function, which returns a matplotlib graph, and then painting it on the pygame canvas. 
+
+In the following picture, we can see an example of a listener that asks the program to refresh the graph (`updated = True`). At the bottom we can see the `if updated:` condition that refreshes the graph.  
+
+</br>
+
+![guiCode](https://user-images.githubusercontent.com/90526270/147107147-6db7d947-fdde-49df-9243-974163f33c17.png)
