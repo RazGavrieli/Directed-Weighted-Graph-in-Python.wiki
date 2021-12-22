@@ -8,7 +8,7 @@ We used this function to save graphs with different sizes of nodes, from 1k all 
 
 The graphs we use for performance tests are loaded and saved in the 'testData' directory. 
 
-</br
+
 
 ![testdirectory](https://user-images.githubusercontent.com/90526270/147108340-670bb64b-d7c4-4fd5-b182-aa898d072bb7.png)
 
