@@ -12,7 +12,7 @@ It is also important to note that in our java project we did have few bugs and m
 - times are in MS
 
 We will be comparing the two programs on 1k and 10k graphs, the java program is not capable of loading bigger graphs. 
-** To see the full performance report of the python program, please head to the 'Analyzing Performance' tab ** 
+**To see the full performance report of the python program, please head to the 'Analyzing Performance' tab** 
 
 LOADING TIMES 
 | N. of nodes | 1k | 10k | 
